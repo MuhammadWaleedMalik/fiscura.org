@@ -26,6 +26,8 @@ interface HeaderContent {
     services: string;
     blog: string;
     explore: string;
+    Solutions?: string;
+    Service?: string;
     login: string;
     signup: string;
     logout: string;
@@ -54,7 +56,7 @@ const Header: React.FC = () => {
         link.rel = 'icon';
         document.head.appendChild(link);
       }
-      link.href = websiteInfo.favicon;
+      link.href = '/eneryauct.png';
     };
 
     setFavicon();
